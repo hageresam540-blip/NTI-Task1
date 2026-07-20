@@ -1,0 +1,76 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4f4f4;
+}
+
+h1{
+    text-align:center;
+    color:#6a1b9a;
+}
+
+.photo{
+    text-align:center;
+    margin:20px;
+}
+
+.photo img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid #6a1b9a;
+    object-fit:cover;
+    box-shadow:0 4px 10px gray;
+}
+
+table{
+    width:60%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+th{
+    background:#6a1b9a;
+    color:white;
+    padding:12px;
+    font-size:20px;
+}
+
+td{
+    border:1px solid #ccc;
+    padding:12px;
+}
+
+input,
+select,
+textarea{
+    width:95%;
+    padding:8px;
+    border:1px solid #999;
+    border-radius:5px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    background:#6a1b9a;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+    background:#8e24aa;
+}
+
+tr:nth-child(even){
+    background:#f8f0fc;
+}
